@@ -1,0 +1,13 @@
+ 2025-10-23 14:34:59 | Contato excluido ID=3, Nome=Antonio
+ 2025-10-23 14:36:12 | Contato excluido ID=4, Nome=string
+ 2025-10-23 23:43:49 | Contato excluido ID=5, Nome=Antonio
+ 2025-10-24 12:20:38 | Contato excluido ID=6, Nome=Antonio
+ 2025-10-24 12:41:27 | Contato excluido ID=2, Nome=Nathan
+ 2025-10-24 13:26:36 | Contato excluido ID=12, Nome=Jeremy
+ 2025-10-24 13:26:43 | Contato excluido ID=11, Nome=Jeremiah
+ 2025-10-24 13:34:23 | Contato excluido ID=8, Nome=José
+ 2025-10-24 13:36:11 | Contato excluido ID=13, Nome=Jeremiah Cardoso
+ 2025-10-24 13:36:13 | Contato excluido ID=10, Nome=Christopher
+ 2025-10-24 13:36:15 | Contato excluido ID=9, Nome=Benedict
+ 2025-10-24 13:36:17 | Contato excluido ID=7, Nome=Nathan
+ 2025-10-24 14:33:12 | Contato excluido ID=15, Nome=Chris
