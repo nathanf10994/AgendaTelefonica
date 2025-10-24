@@ -1,2 +1,25 @@
 # AgendaTelefonica
-Aplicação web para gerenciar contatos com múltiplos telefones, usando React.js no frontend, ASP.NET no backend e SQLite. Permite cadastrar, editar, pesquisar e excluir contatos, com validação de telefones e registro de logs de exclusão.
+
+Aplicação web para gerenciamento de contatos, com React.js no frontend, ASP.NET Core no backend e SQLite como banco de dados. Permite adicionar, editar, excluir e pesquisar contatos com múltiplos telefones.
+
+🚀 Funcionalidades
+
+Adicionar contato com nome, idade e múltiplos telefones
+
+Editar contatos e telefones
+
+Excluir contatos (com log de exclusão em logs/log_exclusoes.txt)
+
+Pesquisar por nome ou telefone
+
+Validação automática dos telefones nos formatos (99) 9999-9999 ou (99) 99999-9999
+
+💻 Tecnologias
+
+Frontend: React.js
+
+Backend: ASP.NET Core Web API
+
+Banco de dados: SQLite
+
+Controle de versão: Git/GitHub
